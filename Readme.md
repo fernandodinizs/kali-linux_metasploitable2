@@ -202,8 +202,6 @@ projeto/
     └── foto10.png
 ```
 
-> **Observação:** os caminhos das imagens no README utilizam a pasta `images/`. Mantenha os nomes dos arquivos exatamente como apresentados na estrutura para que as imagens sejam exibidas corretamente no GitHub.
-
 ---
 
 ## Considerações Finais
